@@ -20,7 +20,7 @@ public class LaunchApp4 {
                  Statement statement = connect.createStatement()) {
 
                 String sql = "INSERT INTO student_info(sid, sname, scity) " +
-                        "VALUES(93, 'Ayush', 'x2')";
+                        "VALUES(101, 'Ayush', 'x2')";
 
                 int rowAffected = statement.executeUpdate(sql);
 
